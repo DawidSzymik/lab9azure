@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "name": "debian",
+      "builder_type": "azure-arm",
+      "build_time": 1764664841,
+      "files": null,
+      "artifact_id": "/subscriptions/56e817a0-7857-4bf5-8a57-9b5e8c047409/resourceGroups/azpkbc-rg-advanced-labs/providers/Microsoft.Compute/images/azpkbc-lab09b-base-image",
+      "packer_run_uuid": "761daa6c-03d7-3ca8-30cd-789a9848be96",
+      "custom_data": null
+    }
+  ],
+  "last_run_uuid": "761daa6c-03d7-3ca8-30cd-789a9848be96"
+}

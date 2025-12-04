@@ -1,0 +1,93 @@
+# Packer Ignore File - Best Practices
+# https://developer.hashicorp.com/packer/docs/other/debugging#ignoring-files
+
+# Version control
+.git/
+.gitignore
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.pytest_cache/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build artifacts and logs
+packer-manifest.json
+packer-manifest.json.backup
+*.log
+build.log
+built_version.txt
+build-vars.pkrvars.hcl
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Documentation (not needed for build)
+README.md
+packer-tips.md
+*.md
+
+# Configuration examples (use actual config files)
+config.yaml.example
+variables.pkrvars.hcl.example
+packer-manifest.json.example
+
+# Environment files (may contain secrets)
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+packer-manifest.json
+built_version.txt
+
+# CI/CD files
+.github/
+.gitlab-ci.yml
+Jenkinsfile
+
+# Secrets and credentials
+.secrets/
+*.key
+*.pem
+id_rsa*
+*secret*
+*password*
+
+# Test files
+tests/
+test_*.py
+*_test.py
+
+# Development tools
+.pre-commit-config.yaml
+Makefile
+requirements-dev.txt
